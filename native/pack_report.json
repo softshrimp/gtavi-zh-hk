@@ -1,0 +1,584 @@
+{
+  "format": "GVHKPACK",
+  "version": 2,
+  "source": "D:\\GameLocalization\\gtavi-zh-hk\\outputs\\gtavi-zhhk-PC-1021\\hk-20261215114129Z-r7\\zh-Hant-HK.sqlite",
+  "source_sha256": "a7da5c4a50083b5678c2283105b587dba32463e5f362fbb1977dce25fce06ce5",
+  "pack": "D:\\GameLocalization\\gtavi-zh-hk\\outputs\\gtavi-zhhk-vodka-native-r7-v1\\gtavi_zhhk.bin",
+  "pack_sha256": "857aea5bee54afa9c74e6eeb8ea18296d8ecdc3fb0758ea38355ba73f1ea9dc1",
+  "bytes": 59383708,
+  "records": 529185,
+  "source_positions": 579496,
+  "source_unique_hash_groups": 579422,
+  "source_collision_groups": 37,
+  "source_collision_positions": 74,
+  "collision_source_rows": [
+    {
+      "hash": "07216908",
+      "positions": [
+        {
+          "idx": 148914,
+          "id": "core/0370/07216908",
+          "action": "PROPOSE"
+        },
+        {
+          "idx": 183598,
+          "id": "core/0465/07216908",
+          "action": "PROPOSE"
+        }
+      ]
+    },
+    {
+      "hash": "08815e62",
+      "positions": [
+        {
+          "idx": 32169,
+          "id": "core/0062/08815e62",
+          "action": "PROPOSE"
+        },
+        {
+          "idx": 140981,
+          "id": "core/0351/08815e62",
+          "action": "PROPOSE"
+        }
+      ]
+    },
+    {
+      "hash": "096acb8f",
+      "positions": [
+        {
+          "idx": 464544,
+          "id": "story/0729/096acb8f",
+          "action": "KEEP_ORIGINAL"
+        },
+        {
+          "idx": 545394,
+          "id": "story/1002/096acb8f",
+          "action": "PROPOSE"
+        }
+      ]
+    },
+    {
+      "hash": "0ee92ec0",
+      "positions": [
+        {
+          "idx": 325243,
+          "id": "story/0014/0ee92ec0",
+          "action": "PROPOSE"
+        },
+        {
+          "idx": 552395,
+          "id": "story/1042/0ee92ec0",
+          "action": "PROPOSE"
+        }
+      ]
+    },
+    {
+      "hash": "10bb1e17",
+      "positions": [
+        {
+          "idx": 188781,
+          "id": "core/0478/10bb1e17",
+          "action": "PROPOSE"
+        },
+        {
+          "idx": 438909,
+          "id": "story/0593/10bb1e17",
+          "action": "PROPOSE"
+        }
+      ]
+    },
+    {
+      "hash": "211e4f07",
+      "positions": [
+        {
+          "idx": 98507,
+          "id": "core/0242/211e4f07",
+          "action": "PROPOSE"
+        },
+        {
+          "idx": 149004,
+          "id": "core/0370/211e4f07",
+          "action": "PROPOSE"
+        }
+      ]
+    },
+    {
+      "hash": "22216576",
+      "positions": [
+        {
+          "idx": 301397,
+          "id": "core/0953/22216576",
+          "action": "PROPOSE"
+        },
+        {
+          "idx": 453958,
+          "id": "story/0665/22216576",
+          "action": "PROPOSE"
+        }
+      ]
+    },
+    {
+      "hash": "2a74597b",
+      "positions": [
+        {
+          "idx": 301716,
+          "id": "core/0953/2a74597b",
+          "action": "PROPOSE"
+        },
+        {
+          "idx": 453892,
+          "id": "story/0665/2a74597b",
+          "action": "PROPOSE"
+        }
+      ]
+    },
+    {
+      "hash": "4d925697",
+      "positions": [
+        {
+          "idx": 101411,
+          "id": "core/0251/4d925697",
+          "action": "PROPOSE"
+        },
+        {
+          "idx": 261611,
+          "id": "core/0898/4d925697",
+          "action": "PROPOSE"
+        }
+      ]
+    },
+    {
+      "hash": "50e3207b",
+      "positions": [
+        {
+          "idx": 179018,
+          "id": "core/0454/50e3207b",
+          "action": "PROPOSE"
+        },
+        {
+          "idx": 499998,
+          "id": "story/0849/50e3207b",
+          "action": "PROPOSE"
+        }
+      ]
+    },
+    {
+      "hash": "5633fbe6",
+      "positions": [
+        {
+          "idx": 326196,
+          "id": "story/0023/5633fbe6",
+          "action": "PROPOSE"
+        },
+        {
+          "idx": 361970,
+          "id": "story/0162/5633fbe6",
+          "action": "PROPOSE"
+        }
+      ]
+    },
+    {
+      "hash": "5cc5ac46",
+      "positions": [
+        {
+          "idx": 473886,
+          "id": "story/0782/5cc5ac46",
+          "action": "PROPOSE"
+        },
+        {
+          "idx": 494534,
+          "id": "story/0849/5cc5ac46",
+          "action": "PROPOSE"
+        }
+      ]
+    },
+    {
+      "hash": "615d3fd4",
+      "positions": [
+        {
+          "idx": 29732,
+          "id": "core/0055/615d3fd4",
+          "action": "PROPOSE"
+        },
+        {
+          "idx": 492919,
+          "id": "story/0849/615d3fd4",
+          "action": "PROPOSE"
+        }
+      ]
+    },
+    {
+      "hash": "665be4ee",
+      "positions": [
+        {
+          "idx": 163314,
+          "id": "core/0411/665be4ee",
+          "action": "PROPOSE"
+        },
+        {
+          "idx": 406498,
+          "id": "story/0397/665be4ee",
+          "action": "PROPOSE"
+        }
+      ]
+    },
+    {
+      "hash": "6ba73f65",
+      "positions": [
+        {
+          "idx": 217959,
+          "id": "core/0558/6ba73f65",
+          "action": "PROPOSE"
+        },
+        {
+          "idx": 471359,
+          "id": "story/0768/6ba73f65",
+          "action": "PROPOSE"
+        }
+      ]
+    },
+    {
+      "hash": "74d70fe3",
+      "positions": [
+        {
+          "idx": 107760,
+          "id": "core/0269/74d70fe3",
+          "action": "PROPOSE"
+        },
+        {
+          "idx": 185587,
+          "id": "core/0470/74d70fe3",
+          "action": "PROPOSE"
+        }
+      ]
+    },
+    {
+      "hash": "8885c892",
+      "positions": [
+        {
+          "idx": 277538,
+          "id": "core/0898/8885c892",
+          "action": "PROPOSE"
+        },
+        {
+          "idx": 386956,
+          "id": "story/0335/8885c892",
+          "action": "PROPOSE"
+        }
+      ]
+    },
+    {
+      "hash": "8fbe1db6",
+      "positions": [
+        {
+          "idx": 21068,
+          "id": "core/0031/8fbe1db6",
+          "action": "PROPOSE"
+        },
+        {
+          "idx": 515913,
+          "id": "story/0867/8fbe1db6",
+          "action": "PROPOSE"
+        }
+      ]
+    },
+    {
+      "hash": "9145524b",
+      "positions": [
+        {
+          "idx": 233037,
+          "id": "core/0608/9145524b",
+          "action": "PROPOSE"
+        },
+        {
+          "idx": 402216,
+          "id": "story/0381/9145524b",
+          "action": "PROPOSE"
+        }
+      ]
+    },
+    {
+      "hash": "91d9a0c9",
+      "positions": [
+        {
+          "idx": 191330,
+          "id": "core/0485/91d9a0c9",
+          "action": "PROPOSE"
+        },
+        {
+          "idx": 195558,
+          "id": "core/0495/91d9a0c9",
+          "action": "PROPOSE"
+        }
+      ]
+    },
+    {
+      "hash": "a37455bc",
+      "positions": [
+        {
+          "idx": 102709,
+          "id": "core/0255/a37455bc",
+          "action": "PROPOSE"
+        },
+        {
+          "idx": 507090,
+          "id": "story/0864/a37455bc",
+          "action": "PROPOSE"
+        }
+      ]
+    },
+    {
+      "hash": "a49e5d42",
+      "positions": [
+        {
+          "idx": 191050,
+          "id": "core/0483/a49e5d42",
+          "action": "PROPOSE"
+        },
+        {
+          "idx": 222236,
+          "id": "core/0572/a49e5d42",
+          "action": "PROPOSE"
+        }
+      ]
+    },
+    {
+      "hash": "a7c3c76d",
+      "positions": [
+        {
+          "idx": 82062,
+          "id": "core/0199/a7c3c76d",
+          "action": "PROPOSE"
+        },
+        {
+          "idx": 373846,
+          "id": "story/0273/a7c3c76d",
+          "action": "PROPOSE"
+        }
+      ]
+    },
+    {
+      "hash": "b4290eba",
+      "positions": [
+        {
+          "idx": 134264,
+          "id": "core/0336/b4290eba",
+          "action": "PROPOSE"
+        },
+        {
+          "idx": 561562,
+          "id": "story/1088/b4290eba",
+          "action": "PROPOSE"
+        }
+      ]
+    },
+    {
+      "hash": "b4a021fb",
+      "positions": [
+        {
+          "idx": 464331,
+          "id": "story/0729/b4a021fb",
+          "action": "PROPOSE"
+        },
+        {
+          "idx": 545393,
+          "id": "story/1002/b4a021fb",
+          "action": "PROPOSE"
+        }
+      ]
+    },
+    {
+      "hash": "bd311e40",
+      "positions": [
+        {
+          "idx": 118395,
+          "id": "core/0299/bd311e40",
+          "action": "PROPOSE"
+        },
+        {
+          "idx": 177276,
+          "id": "core/0449/bd311e40",
+          "action": "PROPOSE"
+        }
+      ]
+    },
+    {
+      "hash": "c49850e0",
+      "positions": [
+        {
+          "idx": 133364,
+          "id": "core/0334/c49850e0",
+          "action": "PROPOSE"
+        },
+        {
+          "idx": 204059,
+          "id": "core/0516/c49850e0",
+          "action": "PROPOSE"
+        }
+      ]
+    },
+    {
+      "hash": "cc892586",
+      "positions": [
+        {
+          "idx": 12186,
+          "id": "core/0014/cc892586",
+          "action": "PROPOSE"
+        },
+        {
+          "idx": 481132,
+          "id": "story/0838/cc892586",
+          "action": "PROPOSE"
+        }
+      ]
+    },
+    {
+      "hash": "d2184e23",
+      "positions": [
+        {
+          "idx": 132848,
+          "id": "core/0333/d2184e23",
+          "action": "PROPOSE"
+        },
+        {
+          "idx": 192426,
+          "id": "core/0487/d2184e23",
+          "action": "PROPOSE"
+        }
+      ]
+    },
+    {
+      "hash": "de0b0aa7",
+      "positions": [
+        {
+          "idx": 20058,
+          "id": "core/0029/de0b0aa7",
+          "action": "PROPOSE"
+        },
+        {
+          "idx": 331335,
+          "id": "story/0077/de0b0aa7",
+          "action": "PROPOSE"
+        }
+      ]
+    },
+    {
+      "hash": "e642c801",
+      "positions": [
+        {
+          "idx": 21258,
+          "id": "core/0032/e642c801",
+          "action": "KEEP_ORIGINAL"
+        },
+        {
+          "idx": 487849,
+          "id": "story/0847/e642c801",
+          "action": "PROPOSE"
+        }
+      ]
+    },
+    {
+      "hash": "ec565e06",
+      "positions": [
+        {
+          "idx": 408549,
+          "id": "story/0403/ec565e06",
+          "action": "PROPOSE"
+        },
+        {
+          "idx": 442169,
+          "id": "story/0600/ec565e06",
+          "action": "PROPOSE"
+        }
+      ]
+    },
+    {
+      "hash": "f017f7c0",
+      "positions": [
+        {
+          "idx": 210586,
+          "id": "core/0530/f017f7c0",
+          "action": "PROPOSE"
+        },
+        {
+          "idx": 299803,
+          "id": "core/0924/f017f7c0",
+          "action": "PROPOSE"
+        }
+      ]
+    },
+    {
+      "hash": "f63ba46b",
+      "positions": [
+        {
+          "idx": 165940,
+          "id": "core/0418/f63ba46b",
+          "action": "PROPOSE"
+        },
+        {
+          "idx": 213158,
+          "id": "core/0536/f63ba46b",
+          "action": "PROPOSE"
+        }
+      ]
+    },
+    {
+      "hash": "f8c3bfa6",
+      "positions": [
+        {
+          "idx": 31861,
+          "id": "core/0061/f8c3bfa6",
+          "action": "PROPOSE"
+        },
+        {
+          "idx": 468519,
+          "id": "story/0751/f8c3bfa6",
+          "action": "PROPOSE"
+        }
+      ]
+    },
+    {
+      "hash": "fd7f9a4e",
+      "positions": [
+        {
+          "idx": 221868,
+          "id": "core/0571/fd7f9a4e",
+          "action": "PROPOSE"
+        },
+        {
+          "idx": 322847,
+          "id": "core/1111/fd7f9a4e",
+          "action": "KEEP_ORIGINAL"
+        }
+      ]
+    },
+    {
+      "hash": "fe7cbfd9",
+      "positions": [
+        {
+          "idx": 6947,
+          "id": "core/0004/fe7cbfd9",
+          "action": "PROPOSE"
+        },
+        {
+          "idx": 186568,
+          "id": "core/0472/fe7cbfd9",
+          "action": "PROPOSE"
+        }
+      ]
+    }
+  ],
+  "authored": {
+    "authored_variant_PROPOSE": 34,
+    "authored_variant_SELECTOR_DELTA": 156,
+    "authored_variant_mappings": 190,
+    "parent_propose_mappings": 529073
+  },
+  "variant_actions": {
+    "KEEP_ORIGINAL/00000000": 585,
+    "PROPOSE/00000000": 34,
+    "SELECTOR_DELTA/00000000": 156
+  },
+  "lookup_policy": "hash + exact original UTF-8; unique non-collision hash may fall back to its single authored translation; collision or multi-output hash never guesses",
+  "readback": "PASS"
+}

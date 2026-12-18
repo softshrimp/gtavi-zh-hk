@@ -1,0 +1,29 @@
+{
+  "result": "PASS",
+  "source": "D:\\GameLocalization\\gtavi-zh-hk\\outputs\\gtavi-zhhk-PC-1021\\hk-20261215114129Z-r7\\zh-Hant-HK.sqlite",
+  "pack": "D:\\GameLocalization\\gtavi-zh-hk\\outputs\\gtavi-zhhk-vodka-native-r7-v1\\gtavi_zhhk.bin",
+  "pack_sha256": "857aea5bee54afa9c74e6eeb8ea18296d8ecdc3fb0758ea38355ba73f1ea9dc1",
+  "pack_bytes": 59383708,
+  "pack_records": 529185,
+  "pack_hash_groups": 529089,
+  "stats": {
+    "positions_checked": 579496,
+    "positions_translated_HOLD_VARIANTS": 50,
+    "positions_translated_KEEP_ORIGINAL": 0,
+    "positions_translated_PROPOSE": 529073,
+    "positions_unchanged_HOLD_VARIANTS": 0,
+    "positions_unchanged_KEEP_ORIGINAL": 50373,
+    "positions_unchanged_PROPOSE": 0
+  },
+  "variant_stats": {
+    "HOLD_VARIANTS/SELECTOR_DELTA": 156,
+    "KEEP_ORIGINAL/KEEP_ORIGINAL": 585,
+    "PROPOSE/PROPOSE": 34,
+    "branches_checked": 775,
+    "branches_kept": 585,
+    "branches_translated": 190
+  },
+  "collision_group_count": 37,
+  "collision_fingerprinted_entries": 71,
+  "note": "Exhaustive resolution model over frozen R7 rows and all 775 selector branches. This is separate from the in-title hook evidence."
+}

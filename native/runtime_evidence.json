@@ -1,0 +1,116 @@
+{
+  "schema": "gtavi-zhhk-native-runtime-evidence/2",
+  "recorded_at_pacific": "2026-12-18T06:23:46-08:00",
+  "release": {
+    "package_version": "1.1.0",
+    "status": "TECHNICAL_RUNTIME_VERIFIED_ON_VODKA_0.7.5_NOT_FINAL_GAMEPLAY_QA",
+    "installer_changed_from_r7": true,
+    "dll_changed_from_r7": false,
+    "pack_changed_from_r7": false
+  },
+  "target": {
+    "game": "Xbox Series 1.0.2.1 (b99f876b74d4a77f03af5f878223b27bd647b5c35a79d5decd9f716504239e93)",
+    "supported_hosts": [
+      "Official Windows x64 VODKA 0.7.5",
+      "Official Windows x64 VODKA 0.7.7"
+    ],
+    "language_base": "zh-TW",
+    "font_policy": "original_title_font"
+  },
+  "deliverables": {
+    "Install-GTAVI-ZHHK.exe": {
+      "bytes": 897536,
+      "sha256": "baf77f66f2d1709df588ce091825d738b4d5a9bb04eaf12e1730ee0d19a221e0"
+    },
+    "gtavi_zhhk_native.dll": {
+      "bytes": 287232,
+      "sha256": "e023b15da29dd187b3661855e6250ef3983e6e1e3448052be1a5d09ab11fdf77"
+    },
+    "gtavi_zhhk.bin": {
+      "bytes": 59383708,
+      "sha256": "857aea5bee54afa9c74e6eeb8ea18296d8ecdc3fb0758ea38355ba73f1ea9dc1"
+    }
+  },
+  "static_mapping": {
+    "parent_translation_rows": 529073,
+    "keep_original_positions": 50373,
+    "hold_variant_positions": 50,
+    "source_positions": 579496,
+    "pack_records": 529185,
+    "pack_unique_hashes": 579422,
+    "collision_hash_groups": 37,
+    "collision_source_positions": 74,
+    "authored_variant_ids": 272,
+    "authored_variant_branches": 775,
+    "variant_translated": 190,
+    "variant_keep_original": 585,
+    "reports": [
+      "pack_report.json",
+      "static_verification.json"
+    ],
+    "result": "PASS against frozen R7 mapping; this is the exhaustive resolution model, not a claim that every authored runtime branch was encountered."
+  },
+  "v075_runtime": {
+    "tested_at_pacific": "2026-12-18T06:21:05-08:00 to 2026-12-18T06:21:49-08:00",
+    "pid": 38832,
+    "official_tag": "v0.7.5",
+    "official_tag_commit": "926b76cb0a931daeb6f8bf04cd99907f4ff2f1cf",
+    "runtime_log_build_id": "VODKA-BUILD-ID:926b76cb0a93-20261215054955;",
+    "vodka_exe_sha256": "515e2af1bbc04fd883da3e09d1cadbeea08d98d00512f2847443d778a55262d",
+    "test_method": "Copied the official extracted v0.7.5 vodka.exe without changes and launched it in the background with LARP_MODS_DIR pointing at an isolated folder containing only this release's DLL and pack.",
+    "runtime_dependency_note": "The extracted official v0.7.5 folder on the test machine did not yet have its Direct3D 12 Agility runtime beside vodka.exe. The test copy used the already installed official D3D12Core.dll 1.620.2.0 sidecar. An earlier attempt without that sidecar failed at host initialization with 0x887E0003 before the title entry ran. No VODKA, shader, driver, or game binary was modified.",
+    "runtime_log_evidence": [
+      "2026-12-18T14:21:05.054179Z INFO vodka: vodka build build=\"VODKA-BUILD-ID:926b76cb0a93-20261215054955;\"",
+      "2026-12-18T14:21:05.230601Z INFO vodka::mods: mod loaded mod_name=gtavi_zhhk_native path=D:\\GameLocalization\\gtavi-zh-hk\\work\\vodka-native\\v075-compat\\mods\\gtavi_zhhk_native.dll",
+      "2026-12-18T14:21:48.637777Z INFO larp_hle::modules::lifecycle: title: suspending (window gone) routines=2"
+    ],
+    "mod_log_observations": {
+      "dll_process_attach_pid": 38832,
+      "dll_notification_armed_status": "0x00000000",
+      "detected_image": "larp-image-b99f876b74d4a77f.dll",
+      "image_base": "0x7ffa878f0000",
+      "image_size": "0xb06d000",
+      "title_entry_locale": "zh-TW",
+      "pack_records": 529185,
+      "source_positions": 579496,
+      "unique_hashes": 579422,
+      "collision_hashes": 37,
+      "pack_bytes": 59383708,
+      "status": "ACTIVE",
+      "hooks": 2,
+      "site_a": "0x7ffa8b04d280",
+      "site_b_patch": "0x7ffa8852f49e",
+      "widget_hits_observed": 8,
+      "widget_exact_hits_observed": 3,
+      "authored_collision_exact_hits_observed": 0,
+      "authored_variant_exact_hits_observed": 0,
+      "ambiguous_hits_observed": 0
+    },
+    "title_only_observation": "The title process stayed responsive and logged 30.0 fps at the splash/title stage. The window then went away and the host logged title: suspending (window gone). The log contained no device removed, no D3D12 failure and no host ERROR line in this run.",
+    "not_tested_in_this_run": [
+      "Extended natural gameplay, frame pacing, or visual texture completeness",
+      "A screenshot of a visible v0.7.5 zh-HK string; exact lookup hits were counted in the log",
+      "Runtime exercise of authored collision groups or selector-dependent branches",
+      "Independent Claude or Agy acceptance"
+    ]
+  },
+  "earlier_evidence": {
+    "v077_runtime": "The unchanged R7 DLL loaded in VODKA 0.7.7 and produced the same STATUS=ACTIVE and 529185 entries. Earlier run 2 displayed a Hong Kong Chinese brightness prompt. The separate R7 runtime report is retained in the project archive and is not bundled in this ZIP.",
+    "why_v075_is_recommended_here": "On this test machine VODKA 0.7.7 reproduced host GPU device removal even with LARP_NO_MODS=1, while the user reports v0.7.5 runs normally with the MOD. This is a local compatibility choice, not a claim that all AMD configurations behave identically."
+  },
+  "installer_tests": {
+    "report": "installer_tests.txt",
+    "sha256": "047e135616ee0afa5e3b83f73b04ecd6a58915dbaebf6b5b065eddbbdf9c3ac7",
+    "passed": [
+      "fresh install and readback",
+      "status after install",
+      "idempotent reinstall",
+      "uninstall",
+      "status after uninstall rejected",
+      "different existing DLL refused without overwrite",
+      "force install with backup",
+      "uninstall after force retained backup",
+      "corrupt pack refused before destination creation"
+    ]
+  }
+}

@@ -1,0 +1,50 @@
+### fresh install (exit 0)
+VODKA mods 資料夾：D:\GameLocalization\gtavi-zh-hk\work\vodka-native\installer-tests-297807252e8c453aaad19bb1adddcdc4\fresh mods
+gtavi_zhhk_native.dll：已安裝，SHA-256 吻合。
+gtavi_zhhk.bin：已安裝，SHA-256 吻合。
+已安裝並回讀核實 D:\GameLocalization\gtavi-zh-hk\work\vodka-native\installer-tests-297807252e8c453aaad19bb1adddcdc4\fresh mods\gtavi_zhhk_native.dll (287232 bytes, SHA-256 e023b15da29dd187b3661855e6250ef3983e6e1e3448052be1a5d09ab11fdf77)
+已安裝並回讀核實 D:\GameLocalization\gtavi-zh-hk\work\vodka-native\installer-tests-297807252e8c453aaad19bb1adddcdc4\fresh mods\gtavi_zhhk.bin (59383708 bytes, SHA-256 857aea5bee54afa9c74e6eeb8ea18296d8ecdc3fb0758ea38355ba73f1ea9dc1)
+
+完成。關閉遊戲後重新啟動 VODKA；遊戲以官方繁體中文（台灣）字庫作基礎。
+執行 --uninstall 可移除本安裝器寫入的檔案。
+### status after install (exit 0)
+gtavi_zhhk_native.dll: 已安裝，SHA-256 吻合 (287232 bytes)
+gtavi_zhhk.bin: 已安裝，SHA-256 吻合 (59383708 bytes)
+mods 資料夾：D:\GameLocalization\gtavi-zh-hk\work\vodka-native\installer-tests-297807252e8c453aaad19bb1adddcdc4\fresh mods
+### idempotent reinstall (exit 0)
+VODKA mods 資料夾：D:\GameLocalization\gtavi-zh-hk\work\vodka-native\installer-tests-297807252e8c453aaad19bb1adddcdc4\fresh mods
+gtavi_zhhk_native.dll：已安裝，SHA-256 吻合。
+gtavi_zhhk.bin：已安裝，SHA-256 吻合。
+已安裝並回讀核實 D:\GameLocalization\gtavi-zh-hk\work\vodka-native\installer-tests-297807252e8c453aaad19bb1adddcdc4\fresh mods\gtavi_zhhk_native.dll (287232 bytes, SHA-256 e023b15da29dd187b3661855e6250ef3983e6e1e3448052be1a5d09ab11fdf77)
+已安裝並回讀核實 D:\GameLocalization\gtavi-zh-hk\work\vodka-native\installer-tests-297807252e8c453aaad19bb1adddcdc4\fresh mods\gtavi_zhhk.bin (59383708 bytes, SHA-256 857aea5bee54afa9c74e6eeb8ea18296d8ecdc3fb0758ea38355ba73f1ea9dc1)
+
+完成。關閉遊戲後重新啟動 VODKA；遊戲以官方繁體中文（台灣）字庫作基礎。
+執行 --uninstall 可移除本安裝器寫入的檔案。
+### uninstall (exit 0)
+已移除 gtavi_zhhk_native.dll
+已移除 gtavi_zhhk.bin
+已移除安裝清單。遊戲產生的 gtavi_zhhk_native.log 保留作核對紀錄。
+### status after uninstall expected failure (exit 1)
+gtavi_zhhk_native.dll: 未安裝
+gtavi_zhhk.bin: 未安裝
+mods 資料夾：D:\GameLocalization\gtavi-zh-hk\work\vodka-native\installer-tests-297807252e8c453aaad19bb1adddcdc4\fresh mods
+錯誤：安裝狀態不完整或版本不同
+### conflict refusal expected failure (exit 1)
+同名檔案 gtavi_zhhk_native.dll 已存在，但 SHA-256 不同：160754139e8fc03ed9d21a87b152c6d7e15f5a09d0288764997f1f665341dadc
+  D:\GameLocalization\gtavi-zh-hk\work\vodka-native\installer-tests-297807252e8c453aaad19bb1adddcdc4\fresh mods\gtavi_zhhk_native.dll
+錯誤：未覆寫任何檔案。確認要備份並替換時，請加 --force。
+### force with backup (exit 0)
+已安裝並回讀核實 D:\GameLocalization\gtavi-zh-hk\work\vodka-native\installer-tests-297807252e8c453aaad19bb1adddcdc4\fresh mods\gtavi_zhhk_native.dll (287232 bytes, SHA-256 e023b15da29dd187b3661855e6250ef3983e6e1e3448052be1a5d09ab11fdf77)
+已安裝並回讀核實 D:\GameLocalization\gtavi-zh-hk\work\vodka-native\installer-tests-297807252e8c453aaad19bb1adddcdc4\fresh mods\gtavi_zhhk.bin (59383708 bytes, SHA-256 857aea5bee54afa9c74e6eeb8ea18296d8ecdc3fb0758ea38355ba73f1ea9dc1)
+
+完成。關閉遊戲後重新啟動 VODKA；遊戲以官方繁體中文（台灣）字庫作基礎。
+執行 --uninstall 可移除本安裝器寫入的檔案。
+### uninstall after force (exit 0)
+已移除 gtavi_zhhk_native.dll
+已移除 gtavi_zhhk.bin
+已移除安裝清單。遊戲產生的 gtavi_zhhk_native.log 保留作核對紀錄。
+### corrupt payload refusal expected failure (exit 1)
+錯誤：D:\GameLocalization\gtavi-zh-hk\work\vodka-native\installer-tests-297807252e8c453aaad19bb1adddcdc4\corrupt payload\gtavi_zhhk.bin 長度或 SHA-256 不符；拒絕安裝。
+  預期 59383708 bytes / 857aea5bee54afa9c74e6eeb8ea18296d8ecdc3fb0758ea38355ba73f1ea9dc1
+  實際 59383708 bytes / a1fc8c8c1197f24da4cd95934876698ae7fc9ca7904c0e791a939ebd7c55188f
+### evidence directory: D:\GameLocalization\gtavi-zh-hk\work\vodka-native\installer-tests-297807252e8c453aaad19bb1adddcdc4
